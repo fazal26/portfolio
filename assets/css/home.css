@@ -5,7 +5,7 @@
 /* ---------- hero ---------- */
 .hero{padding:var(--s9) var(--s6) var(--s7);display:grid;grid-template-columns:1.6fr 1fr;gap:var(--s7);align-items:end;border-bottom:1px solid var(--border-soft)}
 @media (max-width:1024px){.hero{grid-template-columns:1fr;padding:var(--s7) var(--s4);gap:var(--s6)}}
-h1.head{font-family:var(--font-display);font-weight:400;font-size:clamp(54px,10.5vw,124px);line-height:.88;letter-spacing:-2.5px;text-transform:uppercase}
+h1.head{font-family:var(--font-display);font-weight:400;font-size:clamp(32px,6.4vw,80px);line-height:.9;letter-spacing:-.02em;text-transform:uppercase}
 h1.head .accent{background:linear-gradient(100deg,var(--teal) 0%,var(--violet) 52%,var(--teal-dp) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:220% 100%;animation:drift 9s var(--ease) infinite alternate;padding:0 2px;display:inline-block}
 h1.head .red{color:var(--warm)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s6)}

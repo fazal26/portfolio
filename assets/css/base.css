@@ -238,6 +238,31 @@ header,main,footer,.cs-pager,.skip-link{position:relative;z-index:1}
 .nav ul a:hover::after{width:100%}
 .nav .right-cta{font-family:var(--font-sans);font-weight:700;background:var(--teal);color:var(--bone);padding:10px var(--s4);border:2px solid var(--teal);font-size:12px;letter-spacing:1px;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;transition:box-shadow .25s var(--ease),transform .25s var(--ease)}
 .nav .right-cta:hover{transform:translateY(-2px);box-shadow:0 0 26px var(--glow-teal)}
+
+/* ---------- nav resume button ----------
+   Outlined rather than filled, because "Hire me" beside it is the
+   primary call to action and two solid buttons would compete.
+   The border is the solid accent, not --accent-border-strong: that
+   token blends to 2.88:1 against the cream page, and the border is
+   this button's only boundary, so it has to clear 3:1 on its own. */
+.nav .nav-cv{font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:1px;
+  text-transform:uppercase;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;
+  padding:10px var(--s3);border:2px solid var(--teal);
+  background:transparent;color:var(--teal);
+  transition:background .25s var(--ease),color .25s var(--ease),
+             border-color .25s var(--ease),transform .25s var(--ease)}
+.nav .nav-cv:hover{background:var(--teal);color:var(--bone);border-color:var(--teal);
+  transform:translateY(-2px)}
+.nav .nav-cv .ic{width:14px;height:14px;flex:0 0 auto}
+/* Below this width the logo, three controls and the section links stop
+   fitting, so the label drops and the icon carries it. The accessible
+   name is unchanged, the button just stops saying it twice over. */
+@media (max-width:1024px){
+  .nav .nav-cv span{position:absolute;width:1px;height:1px;overflow:hidden;
+    clip-path:inset(50%);white-space:nowrap}
+  .nav .nav-cv{padding:10px 11px;gap:0}
+  .nav .nav-cv .ic{width:16px;height:16px}
+}
 .nav .back{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:1.5px;border:1px solid var(--border);padding:var(--s2) 14px;background:transparent;transition:color .2s,border-color .2s;font-weight:500}
 .nav .back:hover{color:var(--teal);border-color:var(--teal)}
 @media (max-width:1024px){
@@ -292,7 +317,7 @@ html.js .stagger > *:nth-child(14){--i:13}
   .photo-block img,.photo-block:hover img{transform:none!important}
   .card:hover,.svc:hover,.craft:hover,.stat:hover,.stack-features .item:hover,
   .cs-section ul.steps li:hover,.tech-grid .chip:hover,.nav ul a:hover,.nav .back:hover,
-  .nav .right-cta:hover,.hero-cta a:hover,.contact .socials a:hover,.contact .email-btn:hover,
+  .nav .right-cta:hover,.nav .nav-cv:hover,.hero-cta a:hover,.contact .socials a:hover,.contact .email-btn:hover,
   .cs-hero .live-link:hover,.card .live:hover,.cs-pager .home:hover{transform:none!important}
   .card:hover .read{transform:none!important}
 }

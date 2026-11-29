@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="robots" content="noindex"/>
+<title>Fazal Karim — Resume source</title>
+<!--
+  Print source for /resume.pdf. Rendered with:
+    node assets/resume/build.cjs
+  Kept in the repo so the PDF can be regenerated instead of hand-edited,
+  which is how it drifted out of step with the site in the first place.
+-->
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --ink:#1a1a1a; --muted:#6b7280; --teal:#13616b; --rule:#c9d4d6;
+    --head-bg:#e8eef0; --bar:#13616b;
+  }
+  body{font-family:"Segoe UI",Calibri,"Helvetica Neue",Arial,sans-serif;
+    font-size:9.1pt;line-height:1.36;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+  /* header */
+  header{background:var(--head-bg);border-left:5px solid var(--bar);
+    padding:9pt 12pt 8pt;margin-bottom:10pt}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:23pt;line-height:1;
+    letter-spacing:.3pt;margin-bottom:4pt}
+  .subtitle{color:var(--teal);font-weight:700;font-size:10.4pt;margin-bottom:6pt}
+  .contact{color:var(--muted);font-size:8.5pt;line-height:1.6}
+  .contact a{color:var(--teal);text-decoration:none}
+
+  /* sections */
+  /* break-after:avoid keeps a section heading from being stranded at the
+     foot of a page, which is where EXPERIENCE landed at the first attempt */
+  h2{color:var(--teal);font-size:8.4pt;font-weight:700;letter-spacing:1.3pt;
+    text-transform:uppercase;border-bottom:.8pt solid var(--rule);
+    padding-bottom:2.5pt;margin:9pt 0 5.5pt;break-after:avoid}
+  section:first-of-type h2{margin-top:0}
+
+  p{text-align:justify}
+  .skill{margin-bottom:3.4pt}
+  .skill b{color:var(--teal)}
+
+  /* experience */
+  .job{margin-bottom:7pt;break-inside:avoid}
+  .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
+  .job-head .role{font-weight:700;font-size:10pt}
+  .job-head .dates{color:var(--muted);font-size:8.6pt;white-space:nowrap}
+  .job .at{font-style:italic;color:#444;font-size:8.6pt;margin:1pt 0 3pt}
+  ul{list-style:none}
+  li{position:relative;padding-left:10pt;margin-bottom:2pt;text-align:justify}
+  li::before{content:'';position:absolute;left:2pt;top:4.6pt;
+    width:3.4pt;height:3.4pt;border-radius:50%;background:var(--teal)}
+
+  /* projects */
+  .proj{margin-bottom:4pt;text-align:justify}
+  .proj b{color:var(--teal)}
+  .proj .tech{font-style:italic;color:var(--muted)}
+
+  .edu{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
+  .edu .dates{color:var(--muted);font-size:8.6pt;white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>FAZAL KARIM</h1>
+  <div class="subtitle">Senior Software Engineer &middot; TypeScript &middot; React &amp; Next.js &middot; Architecture &middot; Design Systems</div>
+  <div class="contact">
+    Lahore, Pakistan &nbsp;&middot;&nbsp; Remote worldwide or relocation &nbsp;&bull;&nbsp; +92 324 496 2952 &nbsp;&bull;&nbsp; <a href="mailto:fazalkarim.dev@gmail.com">fazalkarim.dev@gmail.com</a><br/>
+    <a href="https://linkedin.com/in/fazalkarim">linkedin.com/in/fazalkarim</a> &nbsp;&bull;&nbsp; <a href="https://fazal26.github.io/portfolio">fazal26.github.io/portfolio</a> &nbsp;&bull;&nbsp; <a href="https://github.com/fazal26">github.com/fazal26</a>
+  </div>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p>Senior Software Engineer with nine years building and scaling production TypeScript applications for startups and enterprise clients. Owns delivery end to end: architecture and data modelling, API design, frontend systems, deployment and production support. React and Next.js on the front, Node.js and Express over PostgreSQL behind, with REST and GraphQL APIs secured by JWT, OAuth 2.0 and role-based access control. Builds shared component libraries documented in Storybook and delivers production interfaces to WCAG accessibility standards. Sets and holds a testing standard across unit (Vitest, Jest, React Testing Library) and end-to-end (Playwright, Cypress). Works AI-first with Claude Code and Cursor as a daily part of delivery, applying the same review standard to generated code as to any other contribution. Leads technical decisions, reviews code and mentors engineers across distributed, cross-time-zone teams.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skill"><b>Languages and Core:</b> TypeScript, JavaScript (ES6+), HTML5, CSS3</div>
+  <div class="skill"><b>CSS and Styling:</b> Hand-written CSS3 including Flexbox, Grid, custom properties and media queries; WCAG accessibility; responsive and cross-browser layout; performance and bundle size; Tailwind CSS; Material UI</div>
+  <div class="skill"><b>Frontend:</b> React, Next.js, Vue.js, Angular, React Context, TanStack Query, Redux and Redux Toolkit, jQuery and legacy vanilla JavaScript</div>
+  <div class="skill"><b>Design Systems:</b> Shared component libraries, Storybook documentation, reusable UI architecture</div>
+  <div class="skill"><b>Testing:</b> Playwright, Vitest, Jest, React Testing Library, Cypress, Enzyme</div>
+  <div class="skill"><b>Build and DevOps:</b> Vite, Docker, CI/CD pipelines, Git and GitHub, Bitbucket, Vercel, Heroku</div>
+  <div class="skill"><b>Backend and APIs:</b> Node.js, Express.js, REST APIs, GraphQL, WebSockets and Socket.IO, Microservices, PostgreSQL, MongoDB, Redis, Ruby on Rails</div>
+  <div class="skill"><b>Integrations and Auth:</b> Stripe, Firebase, Supabase, Google Maps, push notifications, JWT, OAuth 2.0, Role-Based Access Control</div>
+  <div class="skill"><b>AI-Assisted Development:</b> Claude Code, Cursor, GitHub Copilot, used as a daily delivery workflow with review and verification of everything generated</div>
+  <div class="skill"><b>Mobile:</b> React Native, BLE (Bluetooth Low Energy), App Store and Play Store releases, Ionic</div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head"><span class="role">Senior Software Engineer</span><span class="dates">May 2022 &ndash; Present</span></div>
+    <div class="at">Self Employed &middot; Remote &middot; United States</div>
+    <ul>
+      <li>Own technical direction and architecture across concurrent client engagements, from data model and API design through to deployment on Docker and CI/CD pipelines, scaling and production support.</li>
+      <li>Build production web applications in TypeScript with React and Next.js front ends, backed by Node.js and Express services on normalized PostgreSQL schemas, secured with JWT and OAuth 2.0.</li>
+      <li>Design and maintain shared component libraries documented in Storybook, keeping UI consistent as products and teams grow.</li>
+      <li>Deliver interfaces to WCAG accessibility standards and write hand-rolled responsive CSS rather than relying on a framework to hide layout problems.</li>
+      <li>Integrate new products into existing mature systems and third-party APIs including payments, maps, authentication and messaging, working from source code where documentation does not exist.</li>
+      <li>Set and hold the standard for code quality, testing and release on every project delivered, and advise clients on technical trade-offs.</li>
+      <li>Use Claude Code and Cursor as a core daily part of the workflow, reviewing generated code to the same standard as any other contribution.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><span class="role">Senior Software Engineer</span><span class="dates">Aug 2021 &ndash; May 2022</span></div>
+    <div class="at">Nisum &middot; Remote &middot; United States</div>
+    <ul>
+      <li>Led development of responsive web applications in TypeScript with React and Angular, ensuring high performance and cross-browser compatibility.</li>
+      <li>Worked as a front end engineer on the Prologis application for a Fortune 500 client, alongside designers and backend engineers.</li>
+      <li>Architected scalable front-end solutions integrated with REST and GraphQL backends.</li>
+      <li>Delivered accessible interfaces to WCAG standards, collaborating with UX and design teams on the user experience.</li>
+      <li>Rolled out CI/CD pipelines and authored integration tests with Jest, partnering with globally distributed teams across time zones.</li>
+      <li>Mentored junior developers and ran code reviews to uphold code quality and best practice.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><span class="role">Associate to Senior Software Engineer</span><span class="dates">Jan 2019 &ndash; Aug 2021</span></div>
+    <div class="at">Devsinc &middot; Lahore, Pakistan</div>
+    <ul>
+      <li>Progressed from associate to senior engineer across two years and eight months.</li>
+      <li>Led end-to-end development of cross-platform mobile and web applications using React, React Native (Expo and CLI) and Ruby on Rails.</li>
+      <li>Architected modular, reusable UI components with React, Redux, Angular, Bootstrap and jQuery, improving maintainability across projects.</li>
+      <li>Created and maintained REST APIs and GraphQL integrations on Ruby on Rails.</li>
+      <li>Integrated third-party services including Stripe, Google Places and Firebase across web and mobile products.</li>
+      <li>Managed code quality and deployment pipelines with Git, Bitbucket and CI/CD, enforcing DRY and SOLID practice through code review.</li>
+      <li>Led sprint planning, stand-ups, retrospectives and backlog grooming in Jira and Trello, and turned proofs of concept into production features.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><span class="role">Software Engineer</span><span class="dates">May 2018 &ndash; Jan 2019</span></div>
+    <div class="at">Codexia Technologies &middot; Lahore, Pakistan</div>
+    <ul>
+      <li>Built hybrid mobile applications with Ionic and Angular, delivering consistent UX across Android and iOS.</li>
+      <li>Shipped Firebase-powered authentication and real-time features for QuitFix, Kodeec and Cambuz.</li>
+      <li>Performed manual QA across platforms, reducing production defects.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><span class="role">Front End Developer</span><span class="dates">Sep 2017 &ndash; Jan 2018</span></div>
+    <div class="at">Narsun Studios &middot; Lahore, Pakistan</div>
+    <ul>
+      <li>Engineered the UI for large-scale live stadium experiences (Xcite Interactive) using Angular, Firebase and PubNub.</li>
+      <li>Enabled real-time audience engagement through frontend and backend synchronization with Express.js.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Selected Projects</h2>
+  <div class="proj"><b>Prologis:</b> Real-estate management platform for sale, rental and lease operations with logistics, measurements and legal-compliance modules, built with an accessibility-first UI delivered to WCAG standards. <span class="tech">React, Node.js, GraphQL</span></div>
+  <div class="proj"><b>Roxova:</b> Enterprise media-licensing platform with built-in legal and compliance handling for owned and third-party content, plus a pre-licensed content library. <span class="tech">Next.js, React, Node.js</span></div>
+  <div class="proj"><b>AnaNinja:</b> Enterprise retail-management platform covering inventory, warehousing, delivery, payments, returns and wishlists. <span class="tech">Vue.js, React Admin, Google Maps, Material UI</span></div>
+  <div class="proj"><b>Go Boon:</b> Referral and candidate-matching platform aggregating job postings from multiple external systems and APIs into personal and corporate profiles. <span class="tech">Angular, React, React Native, Ruby on Rails</span></div>
+  <div class="proj"><b>Run Buddy:</b> Pet-fitness app with trainer scheduling, activity tracking, pet profiles, chat and Stripe payments. <span class="tech">React Native, Ruby on Rails, Stripe</span></div>
+  <div class="proj"><b>Klaro:</b> Connected-device mobile app monitoring humidor temperature and humidity with personalized alerts. Architected the React Native app for iOS and Android, built the BLE layer for pairing, sensor reads and reconnection handling, and managed App Store and Play Store releases. <span class="tech">React Native, Redux, Ruby on Rails, BLE, Shopify</span></div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="edu"><span><b>BS, Software Engineering</b> &middot; University of the Punjab (PUCIT), Lahore</span><span class="dates">2013 &ndash; 2018</span></div>
+</section>
+
+</body>
+</html>

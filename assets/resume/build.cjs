@@ -1,4 +1,4 @@
-/* Renders assets/resume/resume.src.html to resume.pdf.
+/* Renders assets/resume/resume.src.html to Fazal_Karim_Resume.pdf.
    Run from the repo root:  node assets/resume/build.cjs
    Needs a Playwright chromium, which this machine has under
    D:/Projects/portfolio/node_modules. */
@@ -7,7 +7,7 @@ const { chromium } = require('D:/Projects/portfolio/node_modules/playwright');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const SRC = 'file:///' + path.join(__dirname, 'resume.src.html').replace(/\\/g, '/');
-const OUT = path.join(ROOT, 'resume.pdf');
+const OUT = path.join(ROOT, 'Fazal_Karim_Resume.pdf');
 
 (async () => {
   const browser = await chromium.launch({ headless: true, channel: 'chrome' });
